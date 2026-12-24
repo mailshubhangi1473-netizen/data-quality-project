@@ -1,9 +1,6 @@
-|     Area     |    Owner    | Support / Notes |
-|     ----     |    ----     |    --------     |
-|  loading     |             |                 |
-|  validation  |             |                 |
-|  market data |             |                 |
-|  dashboard   |             |                 |
-|  Support     |             |                 |
-
-Note : Support means QA and Release
+| Area        | Owner      | Support / Notes     |
+| ----        | ----       | --------            |
+| Loading     | Sanjay     |                     |
+| Validation  | Vamsi      |                     |
+| Market Data | Evans      |                     |
+| Dashboard   | Shubhangi  |                     |
