@@ -55,7 +55,7 @@ def label(row, duplicate):
     mapped("GRADE", GRADES)
 
     clean["VARIETY_AS_RECORDED"] = get("VARIETY")
-    if get("REMARKS").lower() == "chali" and clean["VARIETY"] not in (None, "Rashi", "Rashi Idi"):
+    if get("REMARKS").lower() == "chali" and clean["VARIETY"] not in (None, "Rashi"):
         fixes.append(f"chali remark: {clean['VARIETY']} -> Rashi (D4)")
         clean["VARIETY"] = "Rashi"
 
