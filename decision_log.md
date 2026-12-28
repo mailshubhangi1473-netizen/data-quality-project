@@ -1,12 +1,16 @@
-## Decision log entries (28 December 2026, owner: Shubhangi Bhattacharjee)
+# Decision log
 
-| No. | Decision | Status |
-|---|---|---|
-| D5 | "Rashi Idi" is kept as its own type, separate from Rashi, including 28 loaded rows remarked "chali". | Awaiting client |
-| D6 | "Current" is read as New crop and "Previous year" as Old crop. | Assumption |
-| D7 | Purchases with no member number are loaded as UNKNOWN (1,017 rows). | Assumption |
-| D8 | Rate paid = amount before advance / quantity in quintals. Where amount differs from quantity x rate by over 0.1%, the recorded amount is used and the row is flagged (137 rows, below). | Assumption |
-| D9 | "Sarak" is read as Saraku and "Gorbalu" as Gorabalu. | Assumption |
+| No. | Decision | Status | Owner | Date |
+|---|---|---|---|---|
+| D1 | Member rate paid per quintal = amount before advance / quantity in quintals. No advance deduction. | Approved | Ravi Vamsi | 28 Dec 2026 |
+| D2 | Saraku and Gorabalu are compared only in months with at least 10 days of APMC prices; otherwise "no market data". | Approved | Ravi Vamsi | 28 Dec 2026 |
+| D3 | An advance with no supply is set aside as "advance only". | Approved | Ravi Vamsi | 28 Dec 2026 |
+| D4 | Chali is treated as Rashi, including 28 loaded Rashi Idi rows remarked "chali" (changed after the client's latest reply). | Confirmed by client | Ravi Vamsi; change by Shubhangi Bhattacharjee | 28 Dec 2026 |
+| D5 | Rashi Idi rows without a "chali" remark are kept separate from Rashi. | Awaiting client | Shubhangi Bhattacharjee | 28 Dec 2026 |
+| D6 | "Current" is read as New crop and "Previous year" as Old crop. | Assumption | Shubhangi Bhattacharjee | 28 Dec 2026 |
+| D7 | Purchases with no member number are loaded as UNKNOWN (1,017 rows). | Assumption | Shubhangi Bhattacharjee | 28 Dec 2026 |
+| D8 | Where amount differs from quantity x rate by over 0.1%, the recorded amount is used and the row is flagged (137 rows, listed below). | Assumption | Shubhangi Bhattacharjee | 28 Dec 2026 |
+| D9 | "Sarak" is read as Saraku and "Gorbalu" as Gorabalu. | Assumption | Shubhangi Bhattacharjee | 28 Dec 2026 |
 
 ### D8 rows
 
@@ -149,5 +153,3 @@
 | TVAG_areca_2026_11.csv | TV13433 | 2.002 | 45780.0 | 45732.27 |
 | TVAG_areca_2026_11.csv | TV13412 | 10.0 | 46900.0 | 4690.3 |
 | TVAG_areca_2026_11.csv | TV13360 | 2.002 | 41070.0 | 41025.97 |
-
-Rate formula: rate paid per quintal = amount before advance / quantity in quintals
